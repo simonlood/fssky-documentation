@@ -1,0 +1,133 @@
+## Version Handling ##
+1. When you open the project in Visual Studio do a "Fetch" to see if there is any changes on the test branch.
+2. If there is changes do a "Pull" to add them locally.
+3. Create a new branch based on the test branch.
+<br>
+4. **Create the endpoint following the manual below**
+<br>
+5. When you have made changes to commit, add a comment and press "commit" then "Push". 
+6. Go to the repository in devops and make a pull request to test, there should be a link suggesting to do a pull request.
+7. Click on "Create"
+8. Click on "Approve" and "Auto-complete" to trigger the build pipeline.
+
+---
+## New Endpoint ##
+Through the creation of a new endpoint, follow the existing structures and namingconventions in the project.
+
+1. In VS Studio search through the project to verify the endpoint does not already exists. Shift+Ctrl+F 
+
+2. Locate the endpoint you want to add in IFS API Explorer 
+```
+CustomerInvoiceAnalysis.svc/OutgoingInvoiceSet
+```
+3. Create the IFS model in **"IFS.Service.Domain.Models.IFSModels"**. Find a suitable folder or create a new one.
+
+4. Create a repository in **"IFS.Service.Infrastructure.Repositories"** Find a suitable folder or create a new one.
+```
+public class CustomerInvoiceAnalysisRepository(IHttpClientFactory factory) : ICustomerInvoiceAnalysisRepository
+{
+    private readonly HttpClient _client = factory.CreateClient("IFSClient");
+    private const string ServiceUri = "CustomerInvoiceAnalysis.svc";
+    public async Task<Result<List<OutgoingInvoiceModel>>> GetOutgoingInvoice(string filter)
+    {
+        string requestUri = $"{ServiceUri}/OutgoingInvoiceSet{filter}";
+        var response = await _client.GetAsync(requestUri);
+        return await response.HandleResponseDefaultOrFailure<List<OutgoingInvoiceModel>>("GetOutgoingInvoice");
+    }
+}
+```
+5. Create an interface for the repository in **"IFS.Service.Application.Common.Interfaces.Repositories"** Find a suitable folder or create a new one. 
+```
+public interface ICustomerInvoiceAnalysisRepository
+{
+    Task<Result<List<OutgoingInvoiceModel>>> GetOutgoingInvoice(string filter);
+}
+```
+Enable the repository for dependency injection in **"IFS.Service.Infrastructure/DependencyInjection"**.
+```
+services.AddScoped<ICustomerInvoiceAnalysisRepository, CustomerInvoiceAnalysisRepository>();
+```
+6. Create the request in **"IFS.Service.Application.CustomerInvoiceAnalysis.OutgoingInvoice"** Depending of the requests complexity you could create its own class, or create it in the handler.
+```
+public record GetOutgoingInvoiceRequest(string? Filter): IRequest<Result<List<OutgoingInvoiceModel>>>;
+```
+7. Create a handler in **"IFS.Service.Application.CustomerInvoiceAnalysis.OutgoingInvoice"**. The QueryHelper.Build can handle all of IFS different queries, "select", "filter" etc... Find a suitable folder or create a new one.
+```
+public sealed class GetOutgoingInvoiceHandler(ICustomerInvoiceAnalysisRepository customerInvoiceAnalysisRepository) 
+    : IRequestHandler<GetOutgoingInvoiceRequest, Result<List<OutgoingInvoiceModel>>>
+{
+    private readonly ICustomerInvoiceAnalysisRepository _customerInvoiceAnalysisRepository = customerInvoiceAnalysisRepository;
+    public async Task<Result<List<OutgoingInvoiceModel>>> Handle(
+        GetOutgoingInvoiceRequest request, 
+        CancellationToken cancellationToken)
+    {
+        var outgoingInvoiceResult = await _customerInvoiceAnalysisRepository.GetOutgoingInvoice(
+            QueryHelper.Build(
+                ("filter", request.Filter)));
+        // return error
+        if (outgoingInvoiceResult.IsFailure)
+        {
+            return Result<List<OutgoingInvoiceModel>>.Failure(outgoingInvoiceResult.Error);
+        }
+        return Result<List<OutgoingInvoiceModel>>.Success(outgoingInvoiceResult.Value);
+    }
+}
+```
+8. Creata a Dto in **"IFS.Service.WebApi.DataTransferObjects.Out"**
+```
+public record OutgoingInvoiceDto 
+{   
+    public string Company { get; set; } 
+    public string InvoiceNo { get; set; } 
+    public DateTime? InvoiceDate { get; set; }
+    public string Identity { get; set; } 
+    public string Name { get; set; } 
+    public string PayerIdentity { get; set; } 
+    public DateTime? DueDate { get; set; }
+    public double? NetAmount { get; set; } 
+    public string Currency { get; set; } 
+    public string PartyType { get; set; }
+    public string InvoiceAddressId { get; set; } 
+}
+```
+9. Create a controller in **"IFS.Service.WebApi.Controllers.v1"**. Find a suitable folder or create a new one.
+```
+public class CustomerInvoiceAnalysisController(ISender sender, IMapper mapper) : BaseController
+{
+    private readonly IMapper _mapper = mapper;
+    private readonly ISender _sender = sender;
+    [HttpGet("OutgoingInvoice")]
+    public async Task<IResult> GetIdentityPayInfo(
+        [FromQuery(Name = "$filter")] string? filter)
+    {
+        var result = await _sender.Send(new GetOutgoingInvoiceRequest(filter));
+        return HandleControllerResult.HandleResult<List<OutgoingInvoiceModel>, OutgoingInvoiceDto>(result, _mapper);
+    }
+}
+```
+10. Enable mappings for the models in **"IFS.Service.WebApi/Mappings/Config"**.
+```
+config.NewConfig<OutgoingInvoiceModel, OutgoingInvoiceDto>();
+```
+11. Add Swagger descriptions in **"IFS.Service.WebApi.Controllers.SwaggerDescriptions.v1.SwaggerDescriptionsV1"**.
+```
+// Controller descriptions
+public const string InvoiceFactoring = "InvoiceFactoring";
+// Consumers
+public const string EasyInvoiceFileCreator = "InvoiceFactoring-Export-FA-EasyInvoiceFileCreator";
+```
+```
+public static class CustomerInvoiceAnalysisController
+{
+    public const string ControllerDescription = InvoiceFactoring;
+    public const string OutgoingInvoice = EasyInvoiceFileCreator;
+}
+```
+12. Add the descriptions on the endpoint in the controller **"IFS.Service.WebApi.Controllers.v1"**. 
+```
+[SwaggerOperation(
+    SwaggerDescriptions.v1.SwaggerDescriptionsV1.CustomerInvoiceAnalysisController.ControllerDescription,
+    SwaggerDescriptions.v1.SwaggerDescriptionsV1.CustomerInvoiceAnalysisController.OutgoingInvoice
+    )]
+```
+

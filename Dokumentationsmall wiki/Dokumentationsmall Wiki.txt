@@ -1,0 +1,53 @@
+# Arkitektur
+###  Infrastruktur/Hur relaterar de olika komponenterna?
+ * Beskriv hur komponenterna interagerar med varandra. Använd diagram t.ex.
+![processflow.png](/.attachments/processflow-80ea263b-3e0d-498a-a9d2-40b00da837ce.png)
+ * Namn på komponenter 
+ * Namn på process/integration
+ * Tydligt start och stop
+
+### Flöden
+* Beskriv dataflödet ut mellan systemen. Indata och utdata samt ev. mappningar.
+* Triggers inbound/outbound HTTP/SFTP/Automated scheduling m.m.
+* Villkor för att data skickas? Hur ofta?
+* Synkront vs asynkront flöde. 
+* Asykrona flöden när vi bryter upp processen/kedjan/runId med t.ex. service bussar/köer/osv
+* Eventuella avvikelser
+
+### Software arkitektur
+* Vilka endpunkter använder vi mot IFS?
+  * Vilka apier används? 
+* Vilka repos är inblandade?
+* CI/CD?
+* IaC?
+* Finns det unit- och integrationstest eller E2E test?
+* Tester/exempel i postman?
+* Testinformation/testanvändare?
+![flowdoc.png](/.attachments/flowdoc-19086e5c-837c-44c3-bd20-d81a365d7ea4.png)
+
+# Allmän Info
+* Vilket system är master?
+* Testmiljöer? Hur dessa är uppsatta? 
+* Hur testade man när integrationen byggdes? 
+* Specificera resursgrupper i Azure, inklusive namn, regioner, och ev. andra relevanta inställningar.
+* Länkar till API swagger dokumentation, externt och internt. 
+* Vart kan man hitta credentials för att använda externt API?
+* Specificera hur man får åtkomst till dessa och om det finns några åtkomstkontroller.
+
+# Process
+* Beskriv affärssyftet och hur integrationen stöder verksamhetens mål.
+* Verksamhetsprocess inblandade parter och ansvar
+* Länkar till all relaterad dokumentation.
+
+# Felsökning
+* Specificera vilka unika ID:n (t.ex. transaktions-ID, meddelande-ID) som används för att spåra integrationer och var dessa lagras.
+* Hur är monitorering konfigurerad? Ange specifika larm och vad de övervakar.
+* Hur felsöker man? Finns det sparade queries?
+
+# Säkerhet
+* Beskriv säkerhetskonfigurationer, brandväggsinställningar, nätverksregler och åtkomstkontroller och så vidare
+* Certifikat, Autentisering och auktorisering. Rotationspolicyer för nycklar och hemligheter, cert internt/extern.
+
+# Prestanda och Skalbarhet ???
+* Beskriv hur prestandan övervakas och mätvärden som används för att bedöma systemets hälsa.
+* Auto scaling eller manuell skalning baserat på belastning. Finns det specifika strategier för hantering av ökad efterfrågan?

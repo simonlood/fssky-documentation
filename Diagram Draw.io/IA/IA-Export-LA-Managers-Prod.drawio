@@ -1,0 +1,218 @@
+<mxfile host="Electron" modified="2024-09-13T13:19:34.555Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.5.3 Chrome/124.0.6367.207 Electron/30.0.6 Safari/537.36" etag="KUWzzEygwXwjtt8SBdls" version="24.5.3" type="device">
+  <diagram name="Page-1" id="f_AenyVWKtoy3raQ5mMk">
+    <mxGraphModel dx="5952" dy="851" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;div style=&quot;background-color: rgb(255, 255, 254); line-height: 18px;&quot;&gt;&lt;div style=&quot;line-height: 18px;&quot;&gt;&lt;div style=&quot;line-height: 18px;&quot;&gt;&lt;div style=&quot;line-height: 18px;&quot;&gt;&lt;div style=&quot;line-height: 18px;&quot;&gt;&lt;div style=&quot;font-family: Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 13px; line-height: 18px; white-space: pre;&quot;&gt;&lt;div style=&quot;line-height: 18px;&quot;&gt;&lt;div style=&quot;line-height: 18px;&quot;&gt;&lt;div&gt;{&lt;/div&gt;&lt;div&gt;&amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;type&quot;&lt;/span&gt;: &lt;span style=&quot;color: #0451a5;&quot;&gt;&quot;Http&quot;&lt;/span&gt;,&lt;/div&gt;&lt;div&gt;&amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;inputs&quot;&lt;/span&gt;: {&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;uri&quot;&lt;/span&gt;: &lt;span style=&quot;color: #0451a5;&quot;&gt;&quot;https://app.iasystemet.se/IAIntegrationWCF2/&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #0451a5;&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;IaIntegrationSi.svc&quot;&lt;/span&gt;,&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;method&quot;&lt;/span&gt;: &lt;span style=&quot;color: #0451a5;&quot;&gt;&quot;POST&quot;&lt;/span&gt;,&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;headers&quot;&lt;/span&gt;: {&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;Content-Lenth&quot;&lt;/span&gt;: &lt;span style=&quot;color: #0451a5;&quot;&gt;&quot;@{length(variables(&#39;requestBody&#39;))}&quot;&lt;/span&gt;,&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;Content-Type&quot;&lt;/span&gt;: &lt;span style=&quot;color: #0451a5;&quot;&gt;&quot;text/xml; charset=utf-8&quot;&lt;/span&gt;,&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;Host&quot;&lt;/span&gt;: &lt;span style=&quot;color: #0451a5;&quot;&gt;&quot;iaat.afaforsakring.se&quot;&lt;/span&gt;,&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;SOAPAction&quot;&lt;/span&gt;: &lt;span style=&quot;color: #0451a5;&quot;&gt;&quot;http://prevention.afa.se/Prevention/2014/01/&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #0451a5;&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;IIaIntegrationSi/SaveUsers&quot;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; },&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;body&quot;&lt;/span&gt;: &lt;span style=&quot;color: #0451a5;&quot;&gt;&quot;@variables(&#39;requestBody&#39;)&quot;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp; }&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" treeRoot="1" id="RN7rTGPtr7P9596X_Lhj-1">
+          <mxCell style="whiteSpace=wrap;html=1;align=center;treeFolding=1;treeMoving=1;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;startArrow&quot;:&quot;none&quot;,&quot;endArrow&quot;:&quot;none&quot;};" vertex="1" parent="1">
+            <mxGeometry x="-1880" y="2800" width="480" height="290" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-2" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;IFS Trigger&lt;/font&gt;&lt;div style=&quot;font-size: 16px;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;font-size: 16px;&quot;&gt;&lt;br&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="-1170" y="2200" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="RN7rTGPtr7P9596X_Lhj-4" target="RN7rTGPtr7P9596X_Lhj-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-4" value="" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/app_services/API_Management_Services.svg;" vertex="1" parent="1">
+          <mxGeometry x="-1162.5" y="2390" width="65" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.497;entryY=0.039;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="RN7rTGPtr7P9596X_Lhj-2" target="RN7rTGPtr7P9596X_Lhj-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-6" value="&lt;font style=&quot;font-size: 29px;&quot;&gt;Nya flödet för IA&lt;/font&gt;&lt;div style=&quot;font-size: 29px;&quot;&gt;&lt;br&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-1238.5" y="2118" width="217" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-7" value="&lt;span style=&quot;font-size: 16px; text-wrap: wrap;&quot;&gt;IA/Export&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="-1097.5" y="2403.98" width="90" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-8" value="&lt;b&gt;IA-Export-LA-Managers-Prod&lt;/b&gt;" style="image;aspect=fixed;html=1;points=[];align=center;image=img/lib/azure2/internet_of_things/Logic_Apps.svg;" vertex="1" parent="1">
+          <mxGeometry x="-1170" y="2540" width="68" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-9" value="" style="whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#dae8fc;strokeColor=#6c8ebf;labelBackgroundColor=default;sketch=0;labelBorderColor=default;" vertex="1" parent="1">
+          <mxGeometry x="-1283" y="2630" width="293" height="880" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="RN7rTGPtr7P9596X_Lhj-11" target="RN7rTGPtr7P9596X_Lhj-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-11" value="&lt;b&gt;Parse_JSON&lt;/b&gt;&lt;div&gt;&lt;b&gt;Variabel: IsManager&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;" style="html=1;whiteSpace=wrap;align=left;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="-1207.9" y="2660.65" width="139.43" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="RN7rTGPtr7P9596X_Lhj-13" target="RN7rTGPtr7P9596X_Lhj-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-13" value="Compose&amp;nbsp;&lt;b style=&quot;text-align: left;&quot;&gt;requestBody&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="-1207.7" y="2910" width="138.51" height="60.65" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="RN7rTGPtr7P9596X_Lhj-16" target="RN7rTGPtr7P9596X_Lhj-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="RN7rTGPtr7P9596X_Lhj-16" target="RN7rTGPtr7P9596X_Lhj-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-16" value="&lt;div&gt;&lt;b&gt;HTTP Create User&lt;/b&gt;&lt;br&gt;&lt;/div&gt;" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#7AA116;strokeColor=none;dashed=0;verticalLabelPosition=middle;verticalAlign=middle;align=left;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.http_protocol;labelPosition=right;labelBackgroundColor=default;html=1;labelBorderColor=default;" vertex="1" parent="1">
+          <mxGeometry x="-1238.8500000000004" y="3329.999434745333" width="28.040697674418606" height="28.040697674418606" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-17" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=none;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="RN7rTGPtr7P9596X_Lhj-18" target="RN7rTGPtr7P9596X_Lhj-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <UserObject label="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;div style=&quot;background-color: rgb(255, 255, 254); line-height: 18px;&quot;&gt;&lt;div style=&quot;line-height: 18px;&quot;&gt;&lt;div style=&quot;line-height: 18px;&quot;&gt;&lt;div style=&quot;line-height: 18px;&quot;&gt;&lt;div style=&quot;line-height: 18px;&quot;&gt;&lt;div style=&quot;font-family: Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 13px; line-height: 18px; white-space: pre;&quot;&gt;&lt;div&gt;{&lt;/div&gt;&lt;div&gt;&amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;type&quot;&lt;/span&gt;: &lt;span style=&quot;color: #0451a5;&quot;&gt;&quot;InitializeVariable&quot;&lt;/span&gt;,&lt;/div&gt;&lt;div&gt;&amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;inputs&quot;&lt;/span&gt;: {&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;variables&quot;&lt;/span&gt;: [&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; {&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;name&quot;&lt;/span&gt;: &lt;span style=&quot;color: #0451a5;&quot;&gt;&quot;requestBody&quot;&lt;/span&gt;,&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;type&quot;&lt;/span&gt;: &lt;span style=&quot;color: #0451a5;&quot;&gt;&quot;string&quot;&lt;/span&gt;,&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;value&quot;&lt;/span&gt;: &lt;span style=&quot;color: #0451a5;&quot;&gt;&quot;&lt;/span&gt;&amp;lt;?xml version=\&quot;1.0\&quot;?&amp;gt;\n&amp;lt;soapenv:Envelope xmlns:soapenv=\&quot;http://schemas.xmlsoap.org/soap/envelope/\&quot;&lt;br&gt;                  xmlns:ns=\&quot;http://prevention.afa.se/Prevention/2014/01\&quot;&lt;br&gt;                  xmlns:iain=\&quot;http://schemas.datacontract.org/2004/07/IAIntegrationWCF2\&quot;&lt;br&gt;                  xmlns:arr=\&quot;http://schemas.microsoft.com/2003/10/Serialization/Arrays\&quot;&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;soapenv:Header/&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;soapenv:Body&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;ns:SaveUsers&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;ns:req&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:IAUsers&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:IAUser&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:Authorizations&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:Authorization&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:Role&amp;gt;Manager&amp;lt;/iain:Role&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:Units&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:ExternalId&amp;gt;\n @{variables(&#39;authorizationsXml&#39;)}\n&amp;lt;/iain:ExternalId&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;/iain:Units&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;/iain:Authorization&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;/iain:Authorizations&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:Email&amp;gt;@{body(&#39;Parse_JSON&#39;)?[&#39;EmailAddress&#39;]}&amp;lt;/iain:Email&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:EmploymentUnitExternalId&amp;gt;@{body(&#39;Parse_JSON&#39;)?[&#39;OrgCode&#39;]}&amp;lt;/iain:EmploymentUnitExternalId&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:ExternalId&amp;gt;@{body(&#39;Parse_JSON&#39;)?[&#39;EmployeeNumber&#39;]}&amp;lt;/iain:ExternalId&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:FirstName&amp;gt;@{body(&#39;Parse_JSON&#39;)?[&#39;FirstName&#39;]}&amp;lt;/iain:FirstName&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:Status&amp;gt;Active&amp;lt;/iain:Status&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:SurName&amp;gt;@{body(&#39;Parse_JSON&#39;)?[&#39;LastName&#39;]}&amp;lt;/iain:SurName&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:UserName&amp;gt;@{body(&#39;Parse_JSON&#39;)?[&#39;EmailAddress&#39;]}&amp;lt;/iain:UserName&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;/iain:IAUser&amp;gt;\n&amp;lt;/iain:IAUsers&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:ImportType&amp;gt;Change&amp;lt;/iain:ImportType&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:User&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:Name&amp;gt;service-l-t&amp;lt;/iain:Name&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:PassWord&amp;gt;**********&amp;lt;/iain:PassWord&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;/iain:User&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;/ns:req&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;/ns:SaveUsers&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;/soapenv:Body&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;/soapenv:Envelope&amp;gt;&lt;span style=&quot;color: #0451a5;&quot;&gt;&quot;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; }&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; ]&lt;/div&gt;&lt;div&gt;&amp;nbsp; }&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" treeRoot="1" id="RN7rTGPtr7P9596X_Lhj-18">
+          <mxCell style="whiteSpace=wrap;html=1;align=center;treeFolding=1;treeMoving=1;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;startArrow&quot;:&quot;none&quot;,&quot;endArrow&quot;:&quot;none&quot;};" vertex="1" parent="1">
+            <mxGeometry x="-880" y="2080" width="1020" height="820" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="RN7rTGPtr7P9596X_Lhj-21" target="RN7rTGPtr7P9596X_Lhj-23">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-1170.72" y="3137" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="RN7rTGPtr7P9596X_Lhj-21" target="RN7rTGPtr7P9596X_Lhj-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-21" value="If&amp;nbsp;&lt;span style=&quot;text-align: left;&quot;&gt;Parse_JSON?[&#39;isManager&#39;] == 1&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="-1201.03" y="3010" width="120.65" height="60.65" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="RN7rTGPtr7P9596X_Lhj-23" target="RN7rTGPtr7P9596X_Lhj-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-23" value="TRUE" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="-1250.3100000000002" y="3121.98" width="49.28" height="29.42" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-24" value="FALSE&lt;div&gt;Do &lt;b&gt;Terminate Cancel&lt;/b&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="-1140" y="3103.38" width="69.28" height="66.62" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-25" value="Response&amp;nbsp;&lt;div&gt;StatusCode(HTTP_CREATE_User)&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="-1243.91" y="3420" width="210" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-26" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="RN7rTGPtr7P9596X_Lhj-27" target="RN7rTGPtr7P9596X_Lhj-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-27" value="Track EmployeeNumber" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="-1260" y="3210" width="120" height="50" as="geometry" />
+        </mxCell>
+        <UserObject label="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;div style=&quot;background-color: rgb(255, 255, 254); line-height: 18px;&quot;&gt;&lt;div style=&quot;line-height: 18px;&quot;&gt;&lt;div style=&quot;line-height: 18px;&quot;&gt;&lt;div style=&quot;line-height: 18px;&quot;&gt;&lt;div style=&quot;line-height: 18px;&quot;&gt;&lt;div style=&quot;font-family: Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 13px; line-height: 18px; white-space: pre;&quot;&gt;&lt;div style=&quot;line-height: 18px;&quot;&gt;&lt;div style=&quot;line-height: 18px;&quot;&gt;&lt;div&gt;{&lt;/div&gt;&lt;div&gt;&amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;type&quot;&lt;/span&gt;: &lt;span style=&quot;color: #0451a5;&quot;&gt;&quot;Http&quot;&lt;/span&gt;,&lt;/div&gt;&lt;div&gt;&amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;inputs&quot;&lt;/span&gt;: {&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;uri&quot;&lt;/span&gt;: &lt;span style=&quot;color: #0451a5;&quot;&gt;&quot;https://app.iasystemet.se/IAIntegrationWCF2/&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #0451a5;&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;IaIntegrationSi.svc&quot;&lt;/span&gt;,&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;method&quot;&lt;/span&gt;: &lt;span style=&quot;color: #0451a5;&quot;&gt;&quot;POST&quot;&lt;/span&gt;,&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;headers&quot;&lt;/span&gt;: {&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;Content-Lenth&quot;&lt;/span&gt;: &lt;span style=&quot;color: #0451a5;&quot;&gt;&quot;@{length(variables(&#39;requestBody&#39;))}&quot;&lt;/span&gt;,&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;Content-Type&quot;&lt;/span&gt;: &lt;span style=&quot;color: #0451a5;&quot;&gt;&quot;text/xml; charset=utf-8&quot;&lt;/span&gt;,&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;Host&quot;&lt;/span&gt;: &lt;span style=&quot;color: #0451a5;&quot;&gt;&quot;iaat.afaforsakring.se&quot;&lt;/span&gt;,&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;SOAPAction&quot;&lt;/span&gt;: &lt;span style=&quot;color: #0451a5;&quot;&gt;&quot;http://prevention.afa.se/Prevention/2014/01/&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: #0451a5;&quot;&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;IIaIntegrationSi/SaveUsers&quot;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; },&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;body&quot;&lt;/span&gt;: &lt;span style=&quot;color: #0451a5;&quot;&gt;&quot;@variables(&#39;requestBody&#39;)&quot;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp; }&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" treeRoot="1" id="RN7rTGPtr7P9596X_Lhj-28">
+          <mxCell style="whiteSpace=wrap;html=1;align=center;treeFolding=1;treeMoving=1;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;startArrow&quot;:&quot;none&quot;,&quot;endArrow&quot;:&quot;none&quot;};" vertex="1" parent="1">
+            <mxGeometry x="450" y="3050" width="480" height="290" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-29" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="RN7rTGPtr7P9596X_Lhj-30" target="RN7rTGPtr7P9596X_Lhj-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-30" value="&lt;b&gt;Get Keyvault&lt;/b&gt;&lt;div&gt;Username&lt;/div&gt;&lt;div&gt;Password&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-1196.5" y="2790" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-31" value="&lt;b&gt;LTINTSE001-IANewEmployee-Prod&lt;/b&gt;" style="image;aspect=fixed;html=1;points=[];align=center;image=img/lib/azure2/internet_of_things/Logic_Apps.svg;" vertex="1" parent="1">
+          <mxGeometry x="1223" y="2220" width="68" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-32" value="" style="whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#dae8fc;strokeColor=#6c8ebf;labelBackgroundColor=default;sketch=0;labelBorderColor=default;" vertex="1" parent="1">
+          <mxGeometry x="1110" y="2310" width="294" height="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-33" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="RN7rTGPtr7P9596X_Lhj-34">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1257.0048387096774" y="2480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-34" value="&lt;b&gt;Service Bus&lt;/b&gt;&lt;div&gt;&lt;b&gt;Topic:&amp;nbsp;&lt;/b&gt;&lt;b&gt;newemployees&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Subscription:&amp;nbsp;&lt;/b&gt;&lt;span style=&quot;text-wrap: wrap;&quot;&gt;&lt;b&gt;IA&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;b style=&quot;text-wrap: wrap;&quot;&gt;peek every 10 min&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b style=&quot;text-wrap: wrap;&quot;&gt;Taking lock&lt;/b&gt;&lt;/div&gt;" style="image;sketch=0;aspect=fixed;html=1;points=[];align=center;image=img/lib/mscae/Service_Bus.svg;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;labelBorderColor=default;" vertex="1" parent="1">
+          <mxGeometry x="1237.0048387096774" y="2320.0005263157896" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-35" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="RN7rTGPtr7P9596X_Lhj-36" target="RN7rTGPtr7P9596X_Lhj-39">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-36" value="&lt;b&gt;Parse json&lt;/b&gt;&lt;br&gt;@decodeBase64&lt;div&gt;(triggerBody()?[&#39;ContentData&#39;])&lt;/div&gt;" style="html=1;whiteSpace=wrap;align=left;" vertex="1" parent="1">
+          <mxGeometry x="1212.32" y="2478" width="105" height="65.98" as="geometry" />
+        </mxCell>
+        <UserObject label="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;div style=&quot;background-color: rgb(255, 255, 254); line-height: 18px;&quot;&gt;&lt;div style=&quot;line-height: 18px;&quot;&gt;&lt;div style=&quot;line-height: 18px;&quot;&gt;&lt;div style=&quot;line-height: 18px;&quot;&gt;&lt;div style=&quot;line-height: 18px;&quot;&gt;&lt;div style=&quot;font-family: Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 13px; line-height: 18px; white-space: pre;&quot;&gt;&lt;div&gt;{&lt;/div&gt;&lt;div&gt;&amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;type&quot;&lt;/span&gt;: &lt;span style=&quot;color: #0451a5;&quot;&gt;&quot;InitializeVariable&quot;&lt;/span&gt;,&lt;/div&gt;&lt;div&gt;&amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;inputs&quot;&lt;/span&gt;: {&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;variables&quot;&lt;/span&gt;: [&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; {&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;name&quot;&lt;/span&gt;: &lt;span style=&quot;color: #0451a5;&quot;&gt;&quot;requestBody&quot;&lt;/span&gt;,&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;type&quot;&lt;/span&gt;: &lt;span style=&quot;color: #0451a5;&quot;&gt;&quot;string&quot;&lt;/span&gt;,&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &lt;span style=&quot;color: #a31515;&quot;&gt;&quot;value&quot;&lt;/span&gt;: &lt;span style=&quot;color: #0451a5;&quot;&gt;&quot;&lt;/span&gt;&amp;lt;?xml version=\&quot;1.0\&quot;?&amp;gt;\n&amp;lt;soapenv:Envelope xmlns:soapenv=\&quot;http://schemas.xmlsoap.org/soap/envelope/\&quot;&lt;br&gt;                  xmlns:ns=\&quot;http://prevention.afa.se/Prevention/2014/01\&quot;&lt;br&gt;                  xmlns:iain=\&quot;http://schemas.datacontract.org/2004/07/IAIntegrationWCF2\&quot;&lt;br&gt;                  xmlns:arr=\&quot;http://schemas.microsoft.com/2003/10/Serialization/Arrays\&quot;&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;soapenv:Header/&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;soapenv:Body&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;ns:SaveUsers&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;ns:req&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:IAUsers&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:IAUser&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:Authorizations&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:Authorization&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:Role&amp;gt;Manager&amp;lt;/iain:Role&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:Units&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:ExternalId&amp;gt;\n @{variables(&#39;authorizationsXml&#39;)}\n&amp;lt;/iain:ExternalId&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;/iain:Units&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;/iain:Authorization&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;/iain:Authorizations&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:Email&amp;gt;@{body(&#39;Parse_JSON&#39;)?[&#39;EmailAddress&#39;]}&amp;lt;/iain:Email&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:EmploymentUnitExternalId&amp;gt;@{body(&#39;Parse_JSON&#39;)?[&#39;OrgCode&#39;]}&amp;lt;/iain:EmploymentUnitExternalId&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:ExternalId&amp;gt;@{body(&#39;Parse_JSON&#39;)?[&#39;EmployeeNumber&#39;]}&amp;lt;/iain:ExternalId&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:FirstName&amp;gt;@{body(&#39;Parse_JSON&#39;)?[&#39;FirstName&#39;]}&amp;lt;/iain:FirstName&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:Status&amp;gt;Active&amp;lt;/iain:Status&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:SurName&amp;gt;@{body(&#39;Parse_JSON&#39;)?[&#39;LastName&#39;]}&amp;lt;/iain:SurName&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:UserName&amp;gt;@{body(&#39;Parse_JSON&#39;)?[&#39;EmailAddress&#39;]}&amp;lt;/iain:UserName&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;/iain:IAUser&amp;gt;\n&amp;lt;/iain:IAUsers&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:ImportType&amp;gt;Change&amp;lt;/iain:ImportType&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:User&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:Name&amp;gt;service-l-t&amp;lt;/iain:Name&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;iain:PassWord&amp;gt;**********&amp;lt;/iain:PassWord&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;/iain:User&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;/ns:req&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;/ns:SaveUsers&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;/soapenv:Body&amp;gt;&lt;br&gt;&#x9;&#x9;&#x9;&#x9;  \n&amp;lt;/soapenv:Envelope&amp;gt;&lt;span style=&quot;color: #0451a5;&quot;&gt;&quot;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; }&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; ]&lt;/div&gt;&lt;div&gt;&amp;nbsp; }&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" treeRoot="1" id="RN7rTGPtr7P9596X_Lhj-37">
+          <mxCell style="whiteSpace=wrap;html=1;align=center;treeFolding=1;treeMoving=1;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;startArrow&quot;:&quot;none&quot;,&quot;endArrow&quot;:&quot;none&quot;};" vertex="1" parent="1">
+            <mxGeometry x="1643" y="2010" width="1020" height="820" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-38" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="RN7rTGPtr7P9596X_Lhj-39" target="RN7rTGPtr7P9596X_Lhj-43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-39" value="&lt;b&gt;Init variables&lt;br&gt;authorizationsArray&lt;/b&gt;: split(Parse_JSON?[&#39;Authorizations&#39;])&lt;br&gt;&lt;b&gt;authorizationsXml&lt;/b&gt;: &quot;&quot;&lt;br&gt;&lt;b&gt;requestBody&lt;/b&gt;:&amp;nbsp;" style="html=1;whiteSpace=wrap;align=left;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="1174.26" y="2590" width="181.12" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-40" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=none;entryX=0.435;entryY=0.818;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="RN7rTGPtr7P9596X_Lhj-37" target="RN7rTGPtr7P9596X_Lhj-39">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="RN7rTGPtr7P9596X_Lhj-43" target="RN7rTGPtr7P9596X_Lhj-45">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="RN7rTGPtr7P9596X_Lhj-43" target="RN7rTGPtr7P9596X_Lhj-47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-43" value="If&amp;nbsp;&lt;span style=&quot;text-align: left;&quot;&gt;Parse_JSON?[&#39;isManager&#39;] == 1&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1204.49" y="2740" width="120.65" height="60.65" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="RN7rTGPtr7P9596X_Lhj-45">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1268" y="2920" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1210" y="2880" />
+              <mxPoint x="1269" y="2880" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-45" value="TRUE" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="1185.1" y="2838.6" width="49.28" height="29.42" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="RN7rTGPtr7P9596X_Lhj-47">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1320" y="3290" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1383" y="2853" />
+              <mxPoint x="1383" y="3290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-47" value="FALSE&lt;div&gt;Do nothing&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="1295.41" y="2820.0000000000005" width="49.28" height="66.62" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-48" value="&lt;b&gt;&lt;br&gt;foreach(Authorization in&amp;nbsp;authorizationsArray)&lt;/b&gt;" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];shape=mxgraph.bpmn.task;whiteSpace=wrap;rectStyle=rounded;size=10;container=1;expand=0;collapsible=0;taskMarker=abstract;isLoopStandard=1;labelPosition=center;verticalLabelPosition=top;align=center;verticalAlign=bottom;fillColor=#ffe6cc;strokeColor=#d79b00;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1180.01" y="2950" width="175.37" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-49" value="&lt;b&gt;Append to string variable&lt;/b&gt;&lt;br&gt;&lt;b&gt;authorizationsXml:&amp;nbsp;&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;&amp;lt;arr:string&amp;gt;&lt;/span&gt;&lt;br&gt;items(&#39;For_each&#39;)&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;&amp;lt;/arr:string&amp;gt;&lt;/span&gt;&lt;br&gt;&lt;/div&gt;" style="html=1;whiteSpace=wrap;align=left;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="RN7rTGPtr7P9596X_Lhj-48">
+          <mxGeometry x="16.25" y="18.46" width="142.87" height="91.54" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-50" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="RN7rTGPtr7P9596X_Lhj-52">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1322.7206976744185" y="3174.0197835825425" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-51" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="RN7rTGPtr7P9596X_Lhj-52" target="RN7rTGPtr7P9596X_Lhj-54">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1229" y="3230" />
+              <mxPoint x="1189" y="3230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-52" value="&lt;div&gt;&lt;b&gt;HTTP Create User&lt;/b&gt;&lt;br&gt;&lt;/div&gt;" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#7AA116;strokeColor=none;dashed=0;verticalLabelPosition=middle;verticalAlign=middle;align=left;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.http_protocol;labelPosition=right;labelBackgroundColor=default;html=1;labelBorderColor=default;" vertex="1" parent="1">
+          <mxGeometry x="1214.6799999999998" y="3159.999434745333" width="28.040697674418606" height="28.040697674418606" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-53" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="RN7rTGPtr7P9596X_Lhj-48" target="RN7rTGPtr7P9596X_Lhj-52">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1269.3" y="3130" as="sourcePoint" />
+            <mxPoint x="1223" y="3579.999434745333" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1268" y="3140" />
+              <mxPoint x="1224" y="3140" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-54" value="&lt;b&gt;Complete Message&lt;/b&gt;&lt;div&gt;on SB&amp;nbsp;&lt;b style=&quot;text-wrap: wrap; text-align: center;&quot;&gt;IA&lt;/b&gt;&lt;/div&gt;&lt;div&gt;newemployees&lt;/div&gt;&lt;div&gt;&amp;nbsp;(topic)&lt;/div&gt;" style="image;sketch=0;aspect=fixed;html=1;points=[];align=left;image=img/lib/mscae/Service_Bus.svg;labelPosition=right;verticalLabelPosition=middle;verticalAlign=middle;labelBorderColor=default;" vertex="1" parent="1">
+          <mxGeometry x="1169.3238709677419" y="3270.0026315789473" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-55" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.981;entryY=0.429;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="RN7rTGPtr7P9596X_Lhj-52" target="RN7rTGPtr7P9596X_Lhj-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RN7rTGPtr7P9596X_Lhj-56" value="&lt;div style=&quot;font-size: 29px;&quot;&gt;Gamla&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1156.31" y="2118" width="217" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
